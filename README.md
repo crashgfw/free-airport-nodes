@@ -1,4 +1,4 @@
-# 2026 年 12 月 01 日免费公益 V2ray/Trojan/SS/Vless/Hysteria2 节点订阅 | 科学上网
+# 2026 年 12 月 02 日免费公益 V2ray/Trojan/SS/Vless/Hysteria2 节点订阅 | 科学上网
 
 ## 1. <a  href="https://f2.st0103.top/1" target="_blank">稳联云</a>
 
@@ -32,30 +32,30 @@
 
 ## 2. 免费订阅
 
-在这个部分，我们将为你介绍2026 年 12 月 01 日的免费V2ray/Trojan/SS/Vless/Hysteria2节点，涵盖美国 香港 - 日本 等多个地区的高速节点。最高测速是20.92MB/S，请注意免费流量为多人共享，具有速度不稳定，速率较低等特点。
+在这个部分，我们将为你介绍2026 年 12 月 02 日的免费V2ray/Trojan/SS/Vless/Hysteria2节点，涵盖美国 香港 - 日本 等多个地区的高速节点。最高测速是20.92MB/S，请注意免费流量为多人共享，具有速度不稳定，速率较低等特点。
 
 ```code
 
 # 如果以下订阅过期，请在免费机场页面 https://v2raya.net/categories/free-nodes/ 查询并使用最新订阅地址
 # V2ray订阅链接：
 
-https://ndxy.fn0821.xyz/nodes/56a9c6136e3af486b8b7195c5b431575
-https://ndxy.fn0821.xyz/nodes/7e66636436395215db5dc1eabab3d5e6
-https://ndxy.fn0821.xyz/nodes/be9d4dbf47e462f28c882bf8f92ee851
-https://ndxy.fn0821.xyz/nodes/61b5fa5914c039a0fe7f7d6173897862
-https://ndxy.fn0821.xyz/nodes/d05738e3818395581dbfe9275fda3427
-https://ndxy.fn0821.xyz/nodes/0673cdc41f46b0a3e10d2080a48a981d
-https://ndxy.fn0821.xyz/nodes/ca5932a475556e5062519e211e3e0b07
-https://ndxy.fn0821.xyz/nodes/3b7a1816f13a36983ca8817b31108a4c
-https://ndxy.fn0821.xyz/nodes/f264d4e504a5d2149e9e3c6a278f5a00
-https://ndxy.fn0821.xyz/nodes/ae38310ed8c2d060e119b2ea4aa66517
-https://ndxy.fn0821.xyz/nodes/4f7fcbb944c63cbf087b2df5cb7a03a5
-https://ndxy.fn0821.xyz/nodes/0128701c6d9840d9d9495a2da5369434
-https://ndxy.fn0821.xyz/nodes/73eaffacff779f060d61ed02cf3aa251
-https://ndxy.fn0821.xyz/nodes/8292e268018f5f49a2b54b89735432ee
-https://ndxy.fn0821.xyz/nodes/da9526636b9077e78a3c1e4a1e7be568
-https://ndxy.fn0821.xyz/nodes/6bbd3f66e572265fd079f954e6f793ff
-https://ndxy.fn0821.xyz/nodes/e325eb228a9ef8310096415d04be0837
+https://ndxy.fn0821.xyz/nodes/4680101eb5af203476f72c979aa35903
+https://ndxy.fn0821.xyz/nodes/3830733cec5d4fc1d5a101400748457a
+https://ndxy.fn0821.xyz/nodes/0628ba67ac403cbcc6bcd2a285a66aac
+https://ndxy.fn0821.xyz/nodes/7d5f5333840566ca0d5185c86ced7bab
+https://ndxy.fn0821.xyz/nodes/3447fbde3b2ed7272e8c8009749bb2e6
+https://ndxy.fn0821.xyz/nodes/e5cf44776acbcf5053dbf428b472eaa0
+https://ndxy.fn0821.xyz/nodes/715a3ac4e6688af488b345eb791a3a1c
+https://ndxy.fn0821.xyz/nodes/0578cf62878155adf0458c359ec1ea32
+https://ndxy.fn0821.xyz/nodes/01c3150ff67bcf0d8b67d33eb7aed5df
+https://ndxy.fn0821.xyz/nodes/360c0c03715d82b261f6a7507fa02979
+https://ndxy.fn0821.xyz/nodes/5d2fdbe3ea6e07fd28da97eaac1bc67e
+https://ndxy.fn0821.xyz/nodes/ac010bcc64ccd870f59b73b34d1a4dce
+https://ndxy.fn0821.xyz/nodes/2de76c363478038b7121af1ec01d880c
+https://ndxy.fn0821.xyz/nodes/27ae112e6a75a2bd37bcf028de4a886e
+https://ndxy.fn0821.xyz/nodes/9562eac693cd7aadcb170e654df16dd6
+https://ndxy.fn0821.xyz/nodes/08aa78e4340237b71dac194dd9118210
+https://ndxy.fn0821.xyz/nodes/a1a1646a6d2f3f20411f7be7a4cf6dae
 
 ```
 
@@ -83,4 +83,4 @@ https://ndxy.fn0821.xyz/nodes/e325eb228a9ef8310096415d04be0837
 
 **如果发现节点全部显示 timeout 或 not stable，即表明订阅地址失效了**。
 
-以上介绍了2026 年 12 月 01 日的V2ray/Trojan/SS/Vless/Hysteria2机场推荐、订阅链接以及订阅节选，以上内容每日更新，保证准确的时效性，为您的网络连接提供可靠支持，感谢阅读。
+以上介绍了2026 年 12 月 02 日的V2ray/Trojan/SS/Vless/Hysteria2机场推荐、订阅链接以及订阅节选，以上内容每日更新，保证准确的时效性，为您的网络连接提供可靠支持，感谢阅读。
