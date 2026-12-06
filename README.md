@@ -1,4 +1,4 @@
-# 2026 年 12 月 05 日免费公益 V2ray/Trojan/SS/Vless/Hysteria2 节点订阅 | 科学上网
+# 2026 年 12 月 06 日免费公益 V2ray/Trojan/SS/Vless/Hysteria2 节点订阅 | 科学上网
 
 ## 1. <a  href="https://f2.st0103.top/1" target="_blank">稳联云</a>
 
@@ -32,7 +32,7 @@
 
 ## 2. 免费订阅
 
-在这个部分，我们将为你介绍2026 年 12 月 05 日的免费V2ray/Trojan/SS/Vless/Hysteria2节点，涵盖美国 香港 - 日本 等多个地区的高速节点。最高测速是20.92MB/S，请注意免费流量为多人共享，具有速度不稳定，速率较低等特点。
+在这个部分，我们将为你介绍2026 年 12 月 06 日的免费V2ray/Trojan/SS/Vless/Hysteria2节点，涵盖美国 香港 - 日本 等多个地区的高速节点。最高测速是20.92MB/S，请注意免费流量为多人共享，具有速度不稳定，速率较低等特点。
 
 ```code
 
@@ -44,18 +44,18 @@ https://ndxy.fn0821.xyz/nodes/7306f6b11aa4b303841eb17f3c7618a1
 https://ndxy.fn0821.xyz/nodes/2c38f3ca7402585458da26c19a303500
 https://ndxy.fn0821.xyz/nodes/d5857787d05fb755d87cfb7d6f46e217
 https://ndxy.fn0821.xyz/nodes/60bdc957d9e84fc0074b8fcc99233140
-https://ndxy.fn0821.xyz/nodes/3bafbb552ea58037353fc11d12384ed9
+https://ndxy.fn0821.xyz/nodes/869edaf536b5d5b133fba1efa31966b3
 https://ndxy.fn0821.xyz/nodes/b9ccfa566c6771c304b1510586401761
 https://ndxy.fn0821.xyz/nodes/9fd8b4101bfef81982b9125c917176b0
 https://ndxy.fn0821.xyz/nodes/27e3046fadab8f60a14dca3e46bc0ae1
 https://ndxy.fn0821.xyz/nodes/785983362dfe77d99ca92b1f3583e44c
 https://ndxy.fn0821.xyz/nodes/4dfc9551420850bc0e08a303aa368786
 https://ndxy.fn0821.xyz/nodes/191a9464e044f6a520b15081aee36139
-https://ndxy.fn0821.xyz/nodes/432465a61b3c3ac1de964c8cc0e940e6
+https://ndxy.fn0821.xyz/nodes/4ea6c4aea3836613212d2489bbc57bce
 https://ndxy.fn0821.xyz/nodes/5b0b2c88e6ff0b173c8c9ff90e148dcc
-https://ndxy.fn0821.xyz/nodes/6bfe3c3ed85e22f63c06fd10c10124d0
-https://ndxy.fn0821.xyz/nodes/174eed14df62ad013589543dfc9bbeac
-https://ndxy.fn0821.xyz/nodes/3f0dfef7ef54c212d23819ce2611795f
+https://ndxy.fn0821.xyz/nodes/9688746844bc4a1ac963489b459cd05c
+https://ndxy.fn0821.xyz/nodes/0bf67a66df15912a46bfad29c75c7404
+https://ndxy.fn0821.xyz/nodes/03bab8470bfa6d6d623f7073074715f6
 
 ```
 
@@ -83,4 +83,4 @@ https://ndxy.fn0821.xyz/nodes/3f0dfef7ef54c212d23819ce2611795f
 
 **如果发现节点全部显示 timeout 或 not stable，即表明订阅地址失效了**。
 
-以上介绍了2026 年 12 月 05 日的V2ray/Trojan/SS/Vless/Hysteria2机场推荐、订阅链接以及订阅节选，以上内容每日更新，保证准确的时效性，为您的网络连接提供可靠支持，感谢阅读。
+以上介绍了2026 年 12 月 06 日的V2ray/Trojan/SS/Vless/Hysteria2机场推荐、订阅链接以及订阅节选，以上内容每日更新，保证准确的时效性，为您的网络连接提供可靠支持，感谢阅读。
