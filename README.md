@@ -46,7 +46,7 @@ https://ndxy.fn0821.xyz/nodes/3a3353368f5283dd4356089d2cfa9c99
 https://ndxy.fn0821.xyz/nodes/132c199db96b8e0c11af3e3cc340a37b
 https://ndxy.fn0821.xyz/nodes/da10856ed500d1be5c14f889c09919d7
 https://ndxy.fn0821.xyz/nodes/bef7e485af88323858ab9f5523e9e490
-https://ndxy.fn0821.xyz/nodes/0dcd03b72935449b07ab91b518f83550
+https://ndxy.fn0821.xyz/nodes/729e383ee3edbd60a608f6078550b6ee
 https://ndxy.fn0821.xyz/nodes/20a12dd43f0403b09b06af5c769a961b
 https://ndxy.fn0821.xyz/nodes/8158f03bf9dba341270f6439dd011ba9
 https://ndxy.fn0821.xyz/nodes/3a37ef9dadd25e0ff5480ced6dd843eb
