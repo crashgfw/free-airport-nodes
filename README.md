@@ -39,7 +39,7 @@
 # 如果以下订阅过期，请在免费机场页面 https://v2raya.net/categories/free-nodes/ 查询并使用最新订阅地址
 # V2ray订阅链接：
 
-https://ndxy.fn0821.xyz/nodes/d06501c6f6a8934cd34e79a974188c3b
+https://ndxy.fn0821.xyz/nodes/a1bbd1e496fc089c0106637c1ac7c401
 https://ndxy.fn0821.xyz/nodes/39db59869643c0bb53c5a38a3dc0d12d
 https://ndxy.fn0821.xyz/nodes/f0b5321e807775e2035939eb973ee9ea
 https://ndxy.fn0821.xyz/nodes/d75478e29d55d1aff470c1dc51dde978
