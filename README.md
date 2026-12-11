@@ -1,4 +1,4 @@
-# 2026 年 12 月 10 日免费公益 V2ray/Trojan/SS/Vless/Hysteria2 节点订阅 | 科学上网
+# 2026 年 12 月 11 日免费公益 V2ray/Trojan/SS/Vless/Hysteria2 节点订阅 | 科学上网
 
 ## 1. <a  href="https://f2.st0103.top/1" target="_blank">稳联云</a>
 
@@ -32,7 +32,7 @@
 
 ## 2. 免费订阅
 
-在这个部分，我们将为你介绍2026 年 12 月 10 日的免费V2ray/Trojan/SS/Vless/Hysteria2节点，涵盖美国 香港 - 日本 等多个地区的高速节点。最高测速是20.92MB/S，请注意免费流量为多人共享，具有速度不稳定，速率较低等特点。
+在这个部分，我们将为你介绍2026 年 12 月 11 日的免费V2ray/Trojan/SS/Vless/Hysteria2节点，涵盖美国 香港 - 日本 等多个地区的高速节点。最高测速是20.92MB/S，请注意免费流量为多人共享，具有速度不稳定，速率较低等特点。
 
 ```code
 
@@ -40,10 +40,10 @@
 # V2ray订阅链接：
 
 https://ndxy.fn0821.xyz/nodes/a1bbd1e496fc089c0106637c1ac7c401
-https://ndxy.fn0821.xyz/nodes/39db59869643c0bb53c5a38a3dc0d12d
+https://ndxy.fn0821.xyz/nodes/efbc92378cd44cd2053e7ad154ef3aed
 https://ndxy.fn0821.xyz/nodes/f0b5321e807775e2035939eb973ee9ea
-https://ndxy.fn0821.xyz/nodes/d75478e29d55d1aff470c1dc51dde978
-https://ndxy.fn0821.xyz/nodes/136e6d95eaef2b32f94fc0db330da356
+https://ndxy.fn0821.xyz/nodes/d755bea42d254bbec6ff0ee5cc5c0d86
+https://ndxy.fn0821.xyz/nodes/3b0275c8b48a65c0df54aaec01b96418
 https://ndxy.fn0821.xyz/nodes/d8e21ac3abb46081d0924785b11cb325
 https://ndxy.fn0821.xyz/nodes/90d17bb13f766ad66a444cd1f5fad3b4
 https://ndxy.fn0821.xyz/nodes/1c2cb05fc865c32089ab4b10bd25fa20
@@ -52,9 +52,9 @@ https://ndxy.fn0821.xyz/nodes/e9ceb27adde8e0528ceeb4bf0973ef06
 https://ndxy.fn0821.xyz/nodes/43332667098c161a250ebb9d12ddf636
 https://ndxy.fn0821.xyz/nodes/35efef65fc7a2b413b06e6e1d9c28e91
 https://ndxy.fn0821.xyz/nodes/c043728c8de2812633069324ad11b31b
-https://ndxy.fn0821.xyz/nodes/091b2186170bee09914ea2a03e758be1
+https://ndxy.fn0821.xyz/nodes/134734060c926a634a1a5073a56474de
 https://ndxy.fn0821.xyz/nodes/977fd648f64874f48cafad3dcbdffc3f
-https://ndxy.fn0821.xyz/nodes/df32c3bae7ea10bd7f6c3e2bff915dde
+https://ndxy.fn0821.xyz/nodes/22a2363d00ff69549b4073acdcb9ef38
 https://ndxy.fn0821.xyz/nodes/1459c71212982ae51d528309f2d1e049
 
 ```
@@ -83,4 +83,4 @@ https://ndxy.fn0821.xyz/nodes/1459c71212982ae51d528309f2d1e049
 
 **如果发现节点全部显示 timeout 或 not stable，即表明订阅地址失效了**。
 
-以上介绍了2026 年 12 月 10 日的V2ray/Trojan/SS/Vless/Hysteria2机场推荐、订阅链接以及订阅节选，以上内容每日更新，保证准确的时效性，为您的网络连接提供可靠支持，感谢阅读。
+以上介绍了2026 年 12 月 11 日的V2ray/Trojan/SS/Vless/Hysteria2机场推荐、订阅链接以及订阅节选，以上内容每日更新，保证准确的时效性，为您的网络连接提供可靠支持，感谢阅读。
