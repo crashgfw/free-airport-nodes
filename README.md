@@ -42,14 +42,14 @@
 https://ndxy.fn0821.xyz/nodes/9d955d2b11467d4588f5e9ed3b8b9121
 https://ndxy.fn0821.xyz/nodes/158e34856e45572b9e226739aa5fed98
 https://ndxy.fn0821.xyz/nodes/3475295ae67e7743b3277b48e0e0f5a3
-https://ndxy.fn0821.xyz/nodes/d0e78af4ec70c1cdbeeddce2711ddf0e
+https://ndxy.fn0821.xyz/nodes/bc5007e20d5b35b28c6ad7ceca13b7dd
 https://ndxy.fn0821.xyz/nodes/c54080b7a379ebcea9059d11b350bb4a
 https://ndxy.fn0821.xyz/nodes/d7aca629984d92373fda4364c2088705
 https://ndxy.fn0821.xyz/nodes/9e4e4dd7bdf838037835c38648f80170
 https://ndxy.fn0821.xyz/nodes/13776bd2d1991d5c4b5f16e14ae4f975
 https://ndxy.fn0821.xyz/nodes/2c196ee88191d8502245ca23fec18acf
 https://ndxy.fn0821.xyz/nodes/29dfede24d5ed5b19b22d5b9dd26e3b0
-https://ndxy.fn0821.xyz/nodes/923cb0bc53fb67b4a238ed4453b23506
+https://ndxy.fn0821.xyz/nodes/f435a4781187ca115aac7f47a8a36e82
 https://ndxy.fn0821.xyz/nodes/faf150cd92eb356b59dc273866c5d795
 https://ndxy.fn0821.xyz/nodes/2992ba54e06d6152c3b360bd59f688f9
 https://ndxy.fn0821.xyz/nodes/2a71b4b14a20e5355f2da992aabfb871
