@@ -39,7 +39,7 @@
 # 如果以下订阅过期，请在免费机场页面 https://v2raya.net/categories/free-nodes/ 查询并使用最新订阅地址
 # V2ray订阅链接：
 
-https://ndxy.fn0821.xyz/nodes/be609ad5df6600b984be7208d51b0b6d
+https://ndxy.fn0821.xyz/nodes/9d955d2b11467d4588f5e9ed3b8b9121
 https://ndxy.fn0821.xyz/nodes/158e34856e45572b9e226739aa5fed98
 https://ndxy.fn0821.xyz/nodes/3475295ae67e7743b3277b48e0e0f5a3
 https://ndxy.fn0821.xyz/nodes/d0e78af4ec70c1cdbeeddce2711ddf0e
@@ -51,11 +51,11 @@ https://ndxy.fn0821.xyz/nodes/2c196ee88191d8502245ca23fec18acf
 https://ndxy.fn0821.xyz/nodes/29dfede24d5ed5b19b22d5b9dd26e3b0
 https://ndxy.fn0821.xyz/nodes/923cb0bc53fb67b4a238ed4453b23506
 https://ndxy.fn0821.xyz/nodes/faf150cd92eb356b59dc273866c5d795
-https://ndxy.fn0821.xyz/nodes/3e529dee6b794b4604c0c2dda6cb805b
+https://ndxy.fn0821.xyz/nodes/2992ba54e06d6152c3b360bd59f688f9
 https://ndxy.fn0821.xyz/nodes/2a71b4b14a20e5355f2da992aabfb871
 https://ndxy.fn0821.xyz/nodes/268c7043f26c3bdbd4e3d1594091841b
 https://ndxy.fn0821.xyz/nodes/3a1d4d1d50c6b8133c604e2239345415
-https://ndxy.fn0821.xyz/nodes/728a0e9686552ec50b3e6bc8a61bf5f6
+https://ndxy.fn0821.xyz/nodes/4553c16d266a5929f7e124574b52ff16
 
 ```
 
