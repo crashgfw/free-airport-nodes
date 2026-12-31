@@ -1,4 +1,4 @@
-# 2026 年 12 月 30 日免费公益 V2ray/Trojan/SS/Vless/Hysteria2 节点订阅 | 科学上网
+# 2026 年 12 月 31 日免费公益 V2ray/Trojan/SS/Vless/Hysteria2 节点订阅 | 科学上网
 
 ## 1. <a  href="https://f2.st0103.top/1" target="_blank">稳联云</a>
 
@@ -32,23 +32,23 @@
 
 ## 2. 免费订阅
 
-在这个部分，我们将为你介绍2026 年 12 月 30 日的免费V2ray/Trojan/SS/Vless/Hysteria2节点，涵盖美国 香港 - 日本 等多个地区的高速节点。最高测速是20.92MB/S，请注意免费流量为多人共享，具有速度不稳定，速率较低等特点。
+在这个部分，我们将为你介绍2026 年 12 月 31 日的免费V2ray/Trojan/SS/Vless/Hysteria2节点，涵盖美国 香港 - 日本 等多个地区的高速节点。最高测速是20.92MB/S，请注意免费流量为多人共享，具有速度不稳定，速率较低等特点。
 
 ```code
 
 # 如果以下订阅过期，请在免费机场页面 https://v2raya.net/categories/free-nodes/ 查询并使用最新订阅地址
 # V2ray订阅链接：
 
-https://ndxy.fn0821.xyz/nodes/59742f012fd5491b8335aac6a0cde67b
+https://ndxy.fn0821.xyz/nodes/2b424ef2ce8ce82093b9ceac2389a2cc
 https://ndxy.fn0821.xyz/nodes/74e17fc53e63188ba064e521f9d60a7a
 https://ndxy.fn0821.xyz/nodes/59f57e4ebabb5c27fdbaed56b580f740
 https://ndxy.fn0821.xyz/nodes/d11b5481e8e97a369521fceb6aaf9c2c
 https://ndxy.fn0821.xyz/nodes/fd4dbc2f5ceebbb2a8af338dfce2d1d4
 https://ndxy.fn0821.xyz/nodes/e71f900476a53d9d9375772327354cd6
-https://ndxy.fn0821.xyz/nodes/5034bfe98a49f01eb67186f36d8e9081
-https://ndxy.fn0821.xyz/nodes/af00a5fa264bfca694519b75d32d9227
+https://ndxy.fn0821.xyz/nodes/80e519c15d43d16cb379fccc680712b4
+https://ndxy.fn0821.xyz/nodes/f995def03c1bae72c54af69c79eca1a1
 https://ndxy.fn0821.xyz/nodes/c5a4f55d787900a02d46d259404fc6e1
-https://ndxy.fn0821.xyz/nodes/9f9b4c514df5a3f696b4a4281b9ec6a4
+https://ndxy.fn0821.xyz/nodes/57594b6336f9bce58b26d06a3d4981ba
 https://ndxy.fn0821.xyz/nodes/f2c490c3a7bb3fe8ea9afaf917b8ac37
 https://ndxy.fn0821.xyz/nodes/6378a6048f2d747b7b762fc4904bcf38
 https://ndxy.fn0821.xyz/nodes/5e7a00be6aea7447d5edbdc8e9ab6df9
@@ -83,4 +83,4 @@ https://ndxy.fn0821.xyz/nodes/0f805ecd6c947ddf0f2e78f93064c1ca
 
 **如果发现节点全部显示 timeout 或 not stable，即表明订阅地址失效了**。
 
-以上介绍了2026 年 12 月 30 日的V2ray/Trojan/SS/Vless/Hysteria2机场推荐、订阅链接以及订阅节选，以上内容每日更新，保证准确的时效性，为您的网络连接提供可靠支持，感谢阅读。
+以上介绍了2026 年 12 月 31 日的V2ray/Trojan/SS/Vless/Hysteria2机场推荐、订阅链接以及订阅节选，以上内容每日更新，保证准确的时效性，为您的网络连接提供可靠支持，感谢阅读。
